@@ -40,7 +40,8 @@ def head(title, desc, r):
 def foot(r):
     return f'''<footer>
   <img src="{r}img/logo.png" alt="Aija Riga"><br>
-  © 2026 Aija Riga · All rights reserved
+  © 2026 Aija Riga · All rights reserved<br>
+  Aija Riga is operated by South Brothers Limited
 </footer>
 </body>
 </html>
