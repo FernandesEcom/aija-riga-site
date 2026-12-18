@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Link &amp; Pearl Bracelet · Aija Riga</title>
+<meta name="description" content="Half gold-tone links, half pearl-like beads, with an adjustable chain.">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="announce">New collection in preparation</div>
+<header>
+  <div class="hdr">
+    <a href="../index.html" aria-label="Aija Riga"><img src="../img/logo.png" alt="Aija Riga" width="700" height="292"></a>
+    <nav><ul><li><a href="../index.html#bestsellers">Bestsellers</a></li><li><a href="../index.html#earrings">Earrings</a></li><li><a href="../index.html#rings">Rings</a></li><li><a href="../index.html#necklaces">Necklaces</a></li><li><a href="../index.html#bracelets">Bracelets</a></li><li><a href="../index.html#about">About</a></li></ul></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="../index.html#bracelets">Bracelets</a> / Gold Link &amp; Pearl Bracelet</p>
+  <div class="pdp">
+    <div class="gal">
+      <div class="gal__main"><img id="main" src="../img/p/39-1.jpg" alt="Gold Link &amp; Pearl Bracelet" width="900" height="900"></div>
+      <div class="gal__thumbs"></div>
+    </div>
+    <div class="info">
+      <p class="card__cat">Bracelet</p>
+      <h1>Gold Link &amp; Pearl Bracelet</h1>
+      <p class="desc">Half gold-tone links, half pearl-like beads, with an adjustable chain.</p>
+      <div class="paused"><strong>Online orders are paused</strong>We are preparing the new Aija Riga collection. This piece is shown for inspiration and is not available to order at the moment.</div>
+      <a class="btn btn--dark" href="../index.html#bracelets">More bracelets</a>
+    </div>
+  </div>
+  <section class="coll">
+    <div class="coll__head"><h2>You may also like</h2></div>
+    <ul class="grid"><li><a class="card" href="../produto/red-heart-woven-bracelet.html"><div class="card__img"><img src="../img/p/40-1.jpg" alt="Red Heart Woven Bracelet" loading="lazy" width="900" height="900"></div><p class="card__cat">Bracelet</p><h3 class="card__name">Red Heart Woven Bracelet</h3></a></li><li><a class="card" href="../produto/pearl-stack-bracelet-set.html"><div class="card__img"><img src="../img/p/41-1.jpg" alt="Pearl Stack Bracelet Set" loading="lazy" width="900" height="900"></div><p class="card__cat">Bracelet</p><h3 class="card__name">Pearl Stack Bracelet Set</h3></a></li><li><a class="card" href="../produto/golden-bangle-stack.html"><div class="card__img"><img src="../img/p/42-1.jpg" alt="Golden Bangle Stack" loading="lazy" width="900" height="900"></div><p class="card__cat">Bracelet</p><h3 class="card__name">Golden Bangle Stack</h3></a></li><li><a class="card" href="../produto/green-stone-tennis-bracelet.html"><div class="card__img"><img src="../img/p/43-1.jpg" alt="Green Stone Tennis Bracelet" loading="lazy" width="900" height="900"></div><p class="card__cat">Bracelet</p><h3 class="card__name">Green Stone Tennis Bracelet</h3></a></li></ul>
+  </section>
+</main>
+<script>
+document.querySelectorAll('.gal__thumbs button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('main').src=b.dataset.src;
+  document.querySelectorAll('.gal__thumbs button').forEach(x=>x.classList.toggle('on',x===b));
+}));
+</script>
+<footer>
+  <img src="../img/logo.png" alt="Aija Riga"><br>
+  © 2026 Aija Riga · All rights reserved
+</footer>
+</body>
+</html>

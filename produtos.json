@@ -1,0 +1,545 @@
+[
+ {
+  "id": 1,
+  "name": "Jasper Teardrop Earrings",
+  "slug": "jasper-teardrop-earrings",
+  "category": "Earrings",
+  "description": "Long faceted teardrops in a warm orange and green stone, each one with its own pattern, hung from slim gold-tone hooks.",
+  "images": [
+   "img/p/01-1.jpg",
+   "img/p/01-2.jpg"
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Garnet-Red Drop Earrings",
+  "slug": "garnet-red-drop-earrings",
+  "category": "Earrings",
+  "description": "A deep red crystal drop under a rose-gold twist lined with small sparkling stones. Hinged hoop closure.",
+  "images": [
+   "img/p/02-1.jpg",
+   "img/p/02-2.jpg"
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Hammered Gold & Baroque Pearl Earrings",
+  "slug": "hammered-gold-and-baroque-pearl-earrings",
+  "category": "Earrings",
+  "description": "A hammered gold-tone square with a baroque pearl beneath it. No two pearls share the same shape.",
+  "images": [
+   "img/p/03-1.jpg",
+   "img/p/03-2.jpg"
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Square Turquoise Studs",
+  "slug": "square-turquoise-studs",
+  "category": "Earrings",
+  "description": "Square turquoise-coloured studs with golden veining, set in a polished gold-tone frame.",
+  "images": [
+   "img/p/04-1.jpg",
+   "img/p/04-2.jpg"
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Crystal Leaf Drop Earrings",
+  "slug": "crystal-leaf-drop-earrings",
+  "category": "Earrings",
+  "description": "Rose-gold leaves and flowers set with clear crystals, ending in a pear-shaped drop. Also shown in a soft pink version.",
+  "images": [
+   "img/p/05-1.jpg",
+   "img/p/05-2.jpg",
+   "img/p/05-3.jpg"
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Crystal Flower Studs",
+  "slug": "crystal-flower-studs",
+  "category": "Earrings",
+  "description": "Five-petal flowers of clear crystals, shown in silver and gold tones.",
+  "images": [
+   "img/p/06-1.jpg",
+   "img/p/06-2.jpg"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Noir Stone Hoops",
+  "slug": "noir-stone-hoops",
+  "category": "Earrings",
+  "description": "Hinged rose-gold hoops lined with oval black stones and small clear crystals.",
+  "images": [
+   "img/p/07-1.jpg"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Lapis Blue Square Drops",
+  "slug": "lapis-blue-square-drops",
+  "category": "Earrings",
+  "description": "A deep blue square stone in a thin gold-tone frame on a simple hook. Discreet and very easy to wear.",
+  "images": [
+   "img/p/08-1.jpg",
+   "img/p/08-2.jpg",
+   "img/p/08-3.jpg"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Twisted Silver Hoops",
+  "slug": "twisted-silver-hoops",
+  "category": "Earrings",
+  "description": "Small open hoops in a twisted silver-tone rope, finished with a stud.",
+  "images": [
+   "img/p/09-1.jpg"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Turquoise Dot Huggies",
+  "slug": "turquoise-dot-huggies",
+  "category": "Earrings",
+  "description": "Chunky gold-tone huggie earrings, each set with a round turquoise-coloured stone.",
+  "images": [
+   "img/p/10-1.jpg",
+   "img/p/10-2.jpg",
+   "img/p/10-3.jpg"
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Triangle Gold Hoops",
+  "slug": "triangle-gold-hoops",
+  "category": "Earrings",
+  "description": "Clean triangular hoops in polished gold tone. A modern everyday pair.",
+  "images": [
+   "img/p/11-1.jpg"
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Gold Cross Studs",
+  "slug": "gold-cross-studs",
+  "category": "Earrings",
+  "description": "Tiny gold-tone crossed-bar studs, made to be worn alone or stacked with other earrings.",
+  "images": [
+   "img/p/12-1.jpg",
+   "img/p/12-2.jpg",
+   "img/p/12-3.jpg",
+   "img/p/12-4.jpg"
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Turquoise Oval Statement Ring",
+  "slug": "turquoise-oval-statement-ring",
+  "category": "Rings",
+  "description": "A large oval turquoise-coloured stone in a beaded silver-tone frame on a split band.",
+  "images": [
+   "img/p/13-1.jpg",
+   "img/p/13-2.jpg",
+   "img/p/13-3.jpg",
+   "img/p/13-4.jpg"
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Smoky Stone Prestige Ring",
+  "slug": "smoky-stone-prestige-ring",
+  "category": "Rings",
+  "description": "An emerald-cut smoky stone flanked by two clear trillion stones on a fine band.",
+  "images": [
+   "img/p/14-1.jpg",
+   "img/p/14-2.jpg"
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Twin Green Stone Wrap Ring",
+  "slug": "twin-green-stone-wrap-ring",
+  "category": "Rings",
+  "description": "An open gold-tone ring holding two marquise stones in deep green and blue.",
+  "images": [
+   "img/p/15-1.jpg",
+   "img/p/15-2.jpg",
+   "img/p/15-3.jpg",
+   "img/p/15-4.jpg"
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Silver Heart Ring",
+  "slug": "silver-heart-ring",
+  "category": "Rings",
+  "description": "A small engraved silver-tone heart with a single clear stone, on a vintage-style band.",
+  "images": [
+   "img/p/16-1.jpg"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Botanical Signet Ring",
+  "slug": "botanical-signet-ring",
+  "category": "Rings",
+  "description": "An oval signet engraved with wild flowers, shown in gold, rose and silver tones.",
+  "images": [
+   "img/p/17-1.jpg",
+   "img/p/17-2.jpg",
+   "img/p/17-3.jpg"
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Moonstone Butterfly Ring",
+  "slug": "moonstone-butterfly-ring",
+  "category": "Rings",
+  "description": "Silver-tone butterfly wings around a milky moonstone-coloured cabochon.",
+  "images": [
+   "img/p/18-1.jpg",
+   "img/p/18-2.jpg"
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Moss Green Bar Ring",
+  "slug": "moss-green-bar-ring",
+  "category": "Rings",
+  "description": "A rectangular moss-green stone set across a slim silver-tone band.",
+  "images": [
+   "img/p/19-1.jpg"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Violet Blossom Ring",
+  "slug": "violet-blossom-ring",
+  "category": "Rings",
+  "description": "An open band with violet and blue crystal flowers that wraps softly around the finger.",
+  "images": [
+   "img/p/20-1.jpg",
+   "img/p/20-2.jpg",
+   "img/p/20-3.jpg"
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Crystal Wave Open Ring",
+  "slug": "crystal-wave-open-ring",
+  "category": "Rings",
+  "description": "An open gold-tone band lined with marquise crystals and finished with two small beads.",
+  "images": [
+   "img/p/21-1.jpg",
+   "img/p/21-2.jpg"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Little Red Heart Ring",
+  "slug": "little-red-heart-ring",
+  "category": "Rings",
+  "description": "A very fine band with a small red heart stone, shown in gold and silver tones.",
+  "images": [
+   "img/p/22-1.jpg",
+   "img/p/22-2.jpg",
+   "img/p/22-3.jpg"
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Silver & Black Wave Ring",
+  "slug": "silver-and-black-wave-ring",
+  "category": "Rings",
+  "description": "Open silver-tone waves with a fine black line, for a sculptural look.",
+  "images": [
+   "img/p/23-1.jpg",
+   "img/p/23-2.jpg"
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Twisted Gold Band",
+  "slug": "twisted-gold-band",
+  "category": "Rings",
+  "description": "A thin gold-tone rope band, made for stacking.",
+  "images": [
+   "img/p/24-1.jpg",
+   "img/p/24-2.jpg"
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Pearl Strand Necklace",
+  "slug": "pearl-strand-necklace",
+  "category": "Necklaces",
+  "description": "A fine strand of small pearl-like beads with a single larger pearl at the centre.",
+  "images": [
+   "img/p/25-1.jpg"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Midnight Blue Pendant",
+  "slug": "midnight-blue-pendant",
+  "category": "Necklaces",
+  "description": "An oval midnight-blue stone in a scalloped gold-tone frame on a fine chain.",
+  "images": [
+   "img/p/26-1.jpg",
+   "img/p/26-2.jpg",
+   "img/p/26-3.jpg",
+   "img/p/26-4.jpg"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Dolphin Crystal Pendant",
+  "slug": "dolphin-crystal-pendant",
+  "category": "Necklaces",
+  "description": "A gold-tone dolphin holding a round ocean-blue crystal.",
+  "images": [
+   "img/p/27-1.jpg"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Amethyst Heart Pendant",
+  "slug": "amethyst-heart-pendant",
+  "category": "Necklaces",
+  "description": "A violet heart-shaped stone in a silver-tone setting on a fine chain.",
+  "images": [
+   "img/p/28-1.jpg"
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Blue Stone Vintage Pendant",
+  "slug": "blue-stone-vintage-pendant",
+  "category": "Necklaces",
+  "description": "An oval blue stone in an ornate gold-tone frame, with a vintage feel.",
+  "images": [
+   "img/p/29-1.jpg"
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Rainbow Cross Layered Necklace",
+  "slug": "rainbow-cross-layered-necklace",
+  "category": "Necklaces",
+  "description": "Layered chains with small colourful stones and a cross drop, shown in silver and gold tones.",
+  "images": [
+   "img/p/30-1.jpg",
+   "img/p/30-2.jpg"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Ocean Wave Pendant",
+  "slug": "ocean-wave-pendant",
+  "category": "Necklaces",
+  "description": "A sculpted blue wave pendant with sparkling crests, on a gold-tone chain.",
+  "images": [
+   "img/p/31-1.jpg"
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Pearl Flower Necklace",
+  "slug": "pearl-flower-necklace",
+  "category": "Necklaces",
+  "description": "Pearl-like beads leading to a gold-tone flower set with clear crystals.",
+  "images": [
+   "img/p/32-1.jpg",
+   "img/p/32-2.jpg"
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Moon Cat Pendant",
+  "slug": "moon-cat-pendant",
+  "category": "Necklaces",
+  "description": "A silver-tone crescent moon with a small cat in milky moonstone-coloured stone.",
+  "images": [
+   "img/p/33-1.jpg",
+   "img/p/33-2.jpg",
+   "img/p/33-3.jpg",
+   "img/p/33-4.jpg"
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Layered Pearl Silver Necklace",
+  "slug": "layered-pearl-silver-necklace",
+  "category": "Necklaces",
+  "description": "Three fine silver-tone strands meeting in one light and one dark pearl.",
+  "images": [
+   "img/p/34-1.jpg",
+   "img/p/34-2.jpg",
+   "img/p/34-3.jpg"
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Little Red Heart Necklace",
+  "slug": "little-red-heart-necklace",
+  "category": "Necklaces",
+  "description": "A small red heart on a delicate gold-tone chain.",
+  "images": [
+   "img/p/35-1.jpg",
+   "img/p/35-2.jpg",
+   "img/p/35-3.jpg",
+   "img/p/35-4.jpg"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Double Snake Chain Necklace",
+  "slug": "double-snake-chain-necklace",
+  "category": "Necklaces",
+  "description": "Two flat snake chains worn together, shown in silver and gold tones.",
+  "images": [
+   "img/p/36-1.jpg",
+   "img/p/36-2.jpg",
+   "img/p/36-3.jpg"
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Aqua Stone Tennis Bracelet",
+  "slug": "aqua-stone-tennis-bracelet",
+  "category": "Bracelets",
+  "description": "A line of clear stones with an aqua centre stone and an adjustable slider clasp.",
+  "images": [
+   "img/p/37-1.jpg",
+   "img/p/37-2.jpg",
+   "img/p/37-3.jpg"
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Sapphire-Blue Sun Bracelet",
+  "slug": "sapphire-blue-sun-bracelet",
+  "category": "Bracelets",
+  "description": "A rose-gold leaf chain with a sun motif of blue and clear stones at the centre.",
+  "images": [
+   "img/p/38-1.jpg",
+   "img/p/38-2.jpg"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Gold Link & Pearl Bracelet",
+  "slug": "gold-link-and-pearl-bracelet",
+  "category": "Bracelets",
+  "description": "Half gold-tone links, half pearl-like beads, with an adjustable chain.",
+  "images": [
+   "img/p/39-1.jpg"
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Red Heart Woven Bracelet",
+  "slug": "red-heart-woven-bracelet",
+  "category": "Bracelets",
+  "description": "A heart-shaped red stone on woven beads with an adjustable knot. Shown with other stone colours.",
+  "images": [
+   "img/p/40-1.jpg",
+   "img/p/40-2.jpg",
+   "img/p/40-3.jpg",
+   "img/p/40-4.jpg"
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Pearl Stack Bracelet Set",
+  "slug": "pearl-stack-bracelet-set",
+  "category": "Bracelets",
+  "description": "A set of stretch bracelets in pearl-like beads with small gold-tone accents.",
+  "images": [
+   "img/p/41-1.jpg"
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Golden Bangle Stack",
+  "slug": "golden-bangle-stack",
+  "category": "Bracelets",
+  "description": "A set of gold-tone bangles with different textures, made to be worn together.",
+  "images": [
+   "img/p/42-1.jpg",
+   "img/p/42-2.jpg"
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Green Stone Tennis Bracelet",
+  "slug": "green-stone-tennis-bracelet",
+  "category": "Bracelets",
+  "description": "A row of green round stones on a gold-tone tennis bracelet. Also shown with clear stones.",
+  "images": [
+   "img/p/43-1.jpg",
+   "img/p/43-2.jpg"
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Braided Gold Cuff",
+  "slug": "braided-gold-cuff",
+  "category": "Bracelets",
+  "description": "An open gold-tone cuff in a soft braided pattern.",
+  "images": [
+   "img/p/44-1.jpg"
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Blue Heart Charm Bracelet",
+  "slug": "blue-heart-charm-bracelet",
+  "category": "Bracelets",
+  "description": "A silver-tone chain with blue and clear stones and a blue heart charm.",
+  "images": [
+   "img/p/45-1.jpg",
+   "img/p/45-2.jpg",
+   "img/p/45-3.jpg",
+   "img/p/45-4.jpg"
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Evil Eye Bead Bracelet",
+  "slug": "evil-eye-bead-bracelet",
+  "category": "Bracelets",
+  "description": "Small enamel eye beads on a gold-tone chain, shown in several colours.",
+  "images": [
+   "img/p/46-1.jpg",
+   "img/p/46-2.jpg",
+   "img/p/46-3.jpg"
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Golden Bead Slider Bracelet",
+  "slug": "golden-bead-slider-bracelet",
+  "category": "Bracelets",
+  "description": "Polished gold-tone beads on an adjustable slider chain.",
+  "images": [
+   "img/p/47-1.jpg",
+   "img/p/47-3.jpg"
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Love Knot Cuff",
+  "slug": "love-knot-cuff",
+  "category": "Bracelets",
+  "description": "A fine open cuff tied in a knot at the centre, shown in silver and gold tones.",
+  "images": [
+   "img/p/48-1.jpg",
+   "img/p/48-2.jpg",
+   "img/p/48-3.jpg",
+   "img/p/48-4.jpg"
+  ]
+ }
+]

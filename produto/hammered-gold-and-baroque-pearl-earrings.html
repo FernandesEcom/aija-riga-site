@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammered Gold &amp; Baroque Pearl Earrings · Aija Riga</title>
+<meta name="description" content="A hammered gold-tone square with a baroque pearl beneath it. No two pearls share the same shape.">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="announce">New collection in preparation</div>
+<header>
+  <div class="hdr">
+    <a href="../index.html" aria-label="Aija Riga"><img src="../img/logo.png" alt="Aija Riga" width="700" height="292"></a>
+    <nav><ul><li><a href="../index.html#bestsellers">Bestsellers</a></li><li><a href="../index.html#earrings">Earrings</a></li><li><a href="../index.html#rings">Rings</a></li><li><a href="../index.html#necklaces">Necklaces</a></li><li><a href="../index.html#bracelets">Bracelets</a></li><li><a href="../index.html#about">About</a></li></ul></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="../index.html#earrings">Earrings</a> / Hammered Gold &amp; Baroque Pearl Earrings</p>
+  <div class="pdp">
+    <div class="gal">
+      <div class="gal__main"><img id="main" src="../img/p/03-1.jpg" alt="Hammered Gold &amp; Baroque Pearl Earrings" width="900" height="900"></div>
+      <div class="gal__thumbs"><button type="button" class="on" data-src="../img/p/03-1.jpg" aria-label="Photo 1"><img src="../img/p/03-1.jpg" alt="" loading="lazy"></button><button type="button" class="" data-src="../img/p/03-2.jpg" aria-label="Photo 2"><img src="../img/p/03-2.jpg" alt="" loading="lazy"></button></div>
+    </div>
+    <div class="info">
+      <p class="card__cat">Earrings</p>
+      <h1>Hammered Gold &amp; Baroque Pearl Earrings</h1>
+      <p class="desc">A hammered gold-tone square with a baroque pearl beneath it. No two pearls share the same shape.</p>
+      <div class="paused"><strong>Online orders are paused</strong>We are preparing the new Aija Riga collection. This piece is shown for inspiration and is not available to order at the moment.</div>
+      <a class="btn btn--dark" href="../index.html#earrings">More earrings</a>
+    </div>
+  </div>
+  <section class="coll">
+    <div class="coll__head"><h2>You may also like</h2></div>
+    <ul class="grid"><li><a class="card" href="../produto/square-turquoise-studs.html"><div class="card__img"><img src="../img/p/04-1.jpg" alt="Square Turquoise Studs" loading="lazy" width="900" height="900"></div><p class="card__cat">Earrings</p><h3 class="card__name">Square Turquoise Studs</h3></a></li><li><a class="card" href="../produto/crystal-leaf-drop-earrings.html"><div class="card__img"><img src="../img/p/05-1.jpg" alt="Crystal Leaf Drop Earrings" loading="lazy" width="900" height="900"></div><p class="card__cat">Earrings</p><h3 class="card__name">Crystal Leaf Drop Earrings</h3></a></li><li><a class="card" href="../produto/crystal-flower-studs.html"><div class="card__img"><img src="../img/p/06-1.jpg" alt="Crystal Flower Studs" loading="lazy" width="900" height="900"></div><p class="card__cat">Earrings</p><h3 class="card__name">Crystal Flower Studs</h3></a></li><li><a class="card" href="../produto/noir-stone-hoops.html"><div class="card__img"><img src="../img/p/07-1.jpg" alt="Noir Stone Hoops" loading="lazy" width="900" height="900"></div><p class="card__cat">Earrings</p><h3 class="card__name">Noir Stone Hoops</h3></a></li></ul>
+  </section>
+</main>
+<script>
+document.querySelectorAll('.gal__thumbs button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('main').src=b.dataset.src;
+  document.querySelectorAll('.gal__thumbs button').forEach(x=>x.classList.toggle('on',x===b));
+}));
+</script>
+<footer>
+  <img src="../img/logo.png" alt="Aija Riga"><br>
+  © 2026 Aija Riga · All rights reserved
+</footer>
+</body>
+</html>

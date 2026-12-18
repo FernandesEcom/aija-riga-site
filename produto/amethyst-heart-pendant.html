@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amethyst Heart Pendant · Aija Riga</title>
+<meta name="description" content="A violet heart-shaped stone in a silver-tone setting on a fine chain.">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="announce">New collection in preparation</div>
+<header>
+  <div class="hdr">
+    <a href="../index.html" aria-label="Aija Riga"><img src="../img/logo.png" alt="Aija Riga" width="700" height="292"></a>
+    <nav><ul><li><a href="../index.html#bestsellers">Bestsellers</a></li><li><a href="../index.html#earrings">Earrings</a></li><li><a href="../index.html#rings">Rings</a></li><li><a href="../index.html#necklaces">Necklaces</a></li><li><a href="../index.html#bracelets">Bracelets</a></li><li><a href="../index.html#about">About</a></li></ul></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="../index.html#necklaces">Necklaces</a> / Amethyst Heart Pendant</p>
+  <div class="pdp">
+    <div class="gal">
+      <div class="gal__main"><img id="main" src="../img/p/28-1.jpg" alt="Amethyst Heart Pendant" width="900" height="900"></div>
+      <div class="gal__thumbs"></div>
+    </div>
+    <div class="info">
+      <p class="card__cat">Necklace</p>
+      <h1>Amethyst Heart Pendant</h1>
+      <p class="desc">A violet heart-shaped stone in a silver-tone setting on a fine chain.</p>
+      <div class="paused"><strong>Online orders are paused</strong>We are preparing the new Aija Riga collection. This piece is shown for inspiration and is not available to order at the moment.</div>
+      <a class="btn btn--dark" href="../index.html#necklaces">More necklaces</a>
+    </div>
+  </div>
+  <section class="coll">
+    <div class="coll__head"><h2>You may also like</h2></div>
+    <ul class="grid"><li><a class="card" href="../produto/blue-stone-vintage-pendant.html"><div class="card__img"><img src="../img/p/29-1.jpg" alt="Blue Stone Vintage Pendant" loading="lazy" width="900" height="900"></div><p class="card__cat">Necklace</p><h3 class="card__name">Blue Stone Vintage Pendant</h3></a></li><li><a class="card" href="../produto/rainbow-cross-layered-necklace.html"><div class="card__img"><img src="../img/p/30-1.jpg" alt="Rainbow Cross Layered Necklace" loading="lazy" width="900" height="900"></div><p class="card__cat">Necklace</p><h3 class="card__name">Rainbow Cross Layered Necklace</h3></a></li><li><a class="card" href="../produto/ocean-wave-pendant.html"><div class="card__img"><img src="../img/p/31-1.jpg" alt="Ocean Wave Pendant" loading="lazy" width="900" height="900"></div><p class="card__cat">Necklace</p><h3 class="card__name">Ocean Wave Pendant</h3></a></li><li><a class="card" href="../produto/pearl-flower-necklace.html"><div class="card__img"><img src="../img/p/32-1.jpg" alt="Pearl Flower Necklace" loading="lazy" width="900" height="900"></div><p class="card__cat">Necklace</p><h3 class="card__name">Pearl Flower Necklace</h3></a></li></ul>
+  </section>
+</main>
+<script>
+document.querySelectorAll('.gal__thumbs button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('main').src=b.dataset.src;
+  document.querySelectorAll('.gal__thumbs button').forEach(x=>x.classList.toggle('on',x===b));
+}));
+</script>
+<footer>
+  <img src="../img/logo.png" alt="Aija Riga"><br>
+  © 2026 Aija Riga · All rights reserved
+</footer>
+</body>
+</html>
